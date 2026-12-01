@@ -37,7 +37,7 @@ Engineering secure-by-design solutions through automation, infrastructure harden
 
 | Project | Description | Tech Stack / Tools | Links |
 | --- | --- | --- | --- |
-| **🛡️ Automated DevSecOps Pipeline** | Automated security scanning pipeline with vulnerability gating, continuous integration, and actionable security reports. | `Python` `Docker` `GitHub Actions` `SAST/DAST` | [View Repo →](https://github.com/your-username/devsecops-pipeline) |
+| **🛡️ Automated DevSecOps Pipeline** | Automated security scanning pipeline with vulnerability gating, continuous integration, and actionable security reports. | `Python` `Docker` `GitHub Actions` `SAST/DAST` | [View Repo →](https://github.com/Brent-Rodriguez/devsecops-engineering-lab) |
 | **🔐 Zero-Trust Microservices** | Hardened microservices architecture featuring zero-trust network policies, infrastructure as code, and encrypted secrets management. | `TypeScript` `Kubernetes` `Terraform` `Vault` | [View Repo →](https://github.com/your-username/zero-trust-microservices) |
 | **🔎 Threat Hunting Dashboard** | Security monitoring and log aggregation platform designed to identify anomalous behavior and support threat investigations. | `Go` `Elasticsearch` `React` `Tailwind CSS` | [View Repo →](https://github.com/your-username/threat-hunting-dashboard) |
 
